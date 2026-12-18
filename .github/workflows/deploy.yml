@@ -13,9 +13,9 @@ concurrency:
 env:
   APP_DIR: /home/deploy/apps/uti-em-movimento
   CONTAINER_NAME: uti-em-movimento-web
-  DOMAIN: uti-em-movimento.larbac.me
+  DOMAIN: uti-em-movimento.ocabral.dev
   CASA_SEGURA_CONTAINER_NAME: casa-segura-web
-  CASA_SEGURA_DOMAIN: casa-segura.larbac.me
+  CASA_SEGURA_DOMAIN: casa-segura.ocabral.dev
 
 jobs:
   deploy:
